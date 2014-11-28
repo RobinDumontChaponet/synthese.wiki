@@ -10,7 +10,7 @@ Bienvenue dans le wiki !
 -	Analyse fonctionnelle (R)
 	-	CSV
 	-	Recherche
--	Etude de la architecture de l'application
+-	Etude de l'architecture de l'application
 	-	Design pattern
 		-	Singleton (Y)
 		-	Objet métiers (Y)
