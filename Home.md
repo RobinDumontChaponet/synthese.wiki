@@ -1,28 +1,28 @@
 Bienvenue dans le wiki !
 ###Plan
 
-Introduction
-	-	Gantt(analyse)
-	-	Etude de l’existant
-	-	Etude approfondie des technologies à utiliser
-    -	Etude de la base de données
-    -	Analyse fonctionnelle
-		-	CSV
-		-	Recherche
-    -	Etude de la architecture de l'application
-		-	MVC
-		-	Définition de l'arborescence
-	-	UML : 
-	 	-  diagramme objet
-	 	-  diagramme de séquence
-	 	-  diagramme de classes
-    -	Etude interactions utilisateurs
-    	-  Description des vues
-    	-  Sécurité
-    	-  Diagramme de cas d'utilisation
-    	-  Diagramme de flux
-	-	Charte graphique
-Conclusion
+-	Introduction
+-	Gantt(analyse)
+-	Etude de l’existant
+-	Etude approfondie des technologies à utiliser
+-	Etude de la base de données
+-	Analyse fonctionnelle
+	-	CSV
+	-	Recherche
+-	Etude de la architecture de l'application
+	-	MVC
+	-	Définition de l'arborescence
+-	UML : 
+	 -  diagramme objet
+	 -  diagramme de séquence
+	 -  diagramme de classes
+-	Etude interactions utilisateurs
+    -  Description des vues
+    -  Sécurité
+    -  Diagramme de cas d'utilisation
+    -  Diagramme de flux
+-	Charte graphique
+-	Conclusion
 
 ###Compte rendu des rendez-vous professionnels
 
