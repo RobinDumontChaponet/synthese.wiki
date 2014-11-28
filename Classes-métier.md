@@ -1,0 +1,7 @@
+Un classe métier est un ensemble de code qui est censé représenter un objet réel, concret, qui se trouve dans notre système d'information. Pour ce faire, une classe métier est composée de 4 parties essentielles :
+
+- Les attributs : Ce sont les différentes caractéristiques qui définissent l'objet. Pour chacune de ces caractéristiques nous attribuons un type. Par exemple, si nous voulons représenter une personne, nous savons qu'une personne est caractérisée par son nom, son prénom, son âge, etc. Nous allons alors déclarer des attributs tels que l'attribut nom est du type chaîne de caractère, le prénom est également du type chaîne de caractère et enfin l'âge de type entier. La cohérence dans les types permet de traiter les données convenablement par la suite, dans le programme.
+
+- Les constructeurs : Ces derniers permettent tout simplement de créer une instance de la classe que l'on appelle objet. Cette instance prendra lors de l’exécution du programme des valeurs bien précises pour chacun des ses attributs. Par exemple, un instance de la classe personne nous servira à manipuler les données d'une personne en particulier.
+
+- Les getters : Il s'agit d'un ensemble de fonctions qui permettent d'accéder à la valeur d'un variable en dehors de la classe. Effectivement, cela est dû au fait que la visibilité d'un attribut dans une classe est limité à la classe même par le mot clé private.
