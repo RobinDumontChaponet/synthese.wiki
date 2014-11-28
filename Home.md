@@ -11,6 +11,7 @@ Bienvenue dans le wiki !
 	-	Recherche
 -	Etude de la architecture de l'application
 	-	Design pattern
+		-	Singleton
 		-	Objet métiers
 		-	DAO
 	-	MVC
