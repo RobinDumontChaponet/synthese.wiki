@@ -51,5 +51,5 @@ Bienvenue dans le wiki !
 -	Codage :
 	-	Nous utiliserons https:// au lieu de http://
 
-	-	Pour envoyer un message à tout les anciens, prendre tout les comptes disponibles
+	-	Pour envoyer un message à tout les anciens, prendre tous les comptes disponibles
 -	BdD : 
