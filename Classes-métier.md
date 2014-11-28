@@ -4,4 +4,8 @@ Un classe métier est un ensemble de code qui est censé représenter un objet r
 
 - Les constructeurs : Ces derniers permettent tout simplement de créer une instance de la classe que l'on appelle objet. Cette instance prendra lors de l’exécution du programme des valeurs bien précises pour chacun des ses attributs. Par exemple, un instance de la classe personne nous servira à manipuler les données d'une personne en particulier.
 
-- Les getters : Il s'agit d'un ensemble de fonctions qui permettent d'accéder à la valeur d'un variable en dehors de la classe. Effectivement, cela est dû au fait que la visibilité d'un attribut dans une classe est limité à la classe même par le mot clé private.
+- Les getters : Il s'agit d'un ensemble de fonctions qui permettent d'accéder à la valeur d'un attribut en dehors de la classe. Effectivement, cela est dû au fait que la visibilité d'un attribut dans une classe est limité à la classe même par le mot clé private.
+
+- Les setters : Il s'agit d'un ensemble de fonctions qui permettent de changer la valeur d'un attribut en étant en dehors de la classe. L'aspect sécurité des données est extrêmement important ici. En effet, pour changer la valeur d'un attribut en utilisant un setter, ce dernier doit contenir un ensemble de condition validant le type de la nouvelle valeur que l'on veut attribuer(entier, chaîne de caractère, ...), son format(utilisation des expressions régulières), sa cohérence(vérifier par exemple qu'un âge d'une personne n'est pas négatif, ...)
+
+- Le toString : Le toString est une fonction qui permet tout simplement de décrire un objet. Cette fonction renvoie une chaîne de caractère qui correspond à la concaténation des valeurs de tous les attributs de l'objet. 
