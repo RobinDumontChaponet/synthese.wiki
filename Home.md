@@ -30,7 +30,7 @@ Bienvenue dans le wiki !
 
 ###Compte rendu des rendez-vous professionnels
 
-####03/12/2014	-	15h-16h (A confirmer)
+####05/12/2014	-	15h-16h (A confirmer)
 
 ####28/11/2014	-	14h30
 
@@ -52,9 +52,6 @@ Bienvenue dans le wiki !
 	-	Il y a plusieurs groupes, 1 par promotions
 -	Codage :
 	-	Nous utiliserons https:// au lieu de http://
-<<<<<<< HEAD
 	-	Pour envoyer un message à tout les anciens, prendre tout les comptes disponibles
 -	DB : 
-=======
--	BDD : 
->>>>>>> origin/master
+
