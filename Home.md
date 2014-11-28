@@ -26,6 +26,8 @@ Bienvenue dans le wiki !
 
 ###Compte rendu des rendez-vous professionnels
 
+####03/12/2014	-	15h-16h (A confirmer)
+
 ####28/11/2014	-	14h30
 
 -	Définit : 1 Moderateur général
@@ -40,6 +42,11 @@ Bienvenue dans le wiki !
 	-	Développer la partie sécurité et afficher dans cette dernière la sécurité concernant le réseau social
 	-	Dans la partie du réseau social :
 		-	Il y a un GROUP par promo (permission remplacer en typeGroupe)
+		-	COMMENTAIRE (rajouter text)
+		-	Etudier ce que M. Pister a fait dans les rajouts DB du réseau social
+	-	Ajouter des numéros pour les chapitres
+	-	Il y a plusieurs groupes, 1 par promotions
 -	Codage :
 	-	Nous utiliserons https:// au lieu de http://
--	BDD : 
+	-	Pour envoyer un message à tout les anciens, prendre tout les comptes disponibles
+-	DB : 
