@@ -1,6 +1,6 @@
 Bienvenue dans le wiki !
 #Rendre le compte rendu le 03/12/2014 - 12h
-###Plan
+##Plan
 
 -	Introduction (Y)
 -	Répartition des tâches (R)
@@ -27,7 +27,7 @@ Bienvenue dans le wiki !
 -	Charte graphique (R)
 -	Conclusion (Y)
 
-###Compte rendu des rendez-vous professionnels
+##Compte rendu des rendez-vous professionnels
 
 ####05/12/2014	-	15h-16h (A confirmer)
 
