@@ -10,6 +10,9 @@ Bienvenue dans le wiki !
 	-	CSV
 	-	Recherche
 -	Etude de la architecture de l'application
+	-	Design pattern
+		-	Objet métiers
+		-	DAO
 	-	MVC
 	-	Définition de l'arborescence
 -	UML : 
