@@ -1,4 +1,5 @@
 Bienvenue dans le wiki !
+#Rendre le compte rendu le 03/12/2014 - 12h
 ###Plan
 
 -	Introduction (Y)
@@ -45,17 +46,10 @@ Bienvenue dans le wiki !
 	-	Dans la partie du réseau social :
 		-	Il y a un GROUP par promo (permission remplacer en typeGroupe)
 		-	COMMENTAIRE (rajouter text)
-		-	Etudier ce que M. Pister a fait dans les rajouts BdD du réseau social
+		-	Etudier ce que M. Pister a fait dans les rajouts DBB du réseau social
 	-	Ajouter des numéros pour les chapitres
 	-	Il y a plusieurs groupes, 1 par promotions
 -	Codage :
 	-	Nous utiliserons https:// au lieu de http://
-<<<<<<< HEAD
 	-	Pour envoyer un message à tout les anciens, prendre tout les comptes disponibles
--	DB : 
-
-=======
-
-	-	Pour envoyer un message à tout les anciens, prendre tous les comptes disponibles
--	BdD : 
->>>>>>> origin/master
+-	DBB : 
