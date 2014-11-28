@@ -10,6 +10,10 @@ Bienvenue dans le wiki !
 	-	CSV
 	-	Recherche
 -	Etude de la architecture de l'application
+	-	Design pattern
+		-	Singleton
+		-	Objet métiers
+		-	DAO
 	-	MVC
 	-	Définition de l'arborescence
 -	UML : 
@@ -48,5 +52,9 @@ Bienvenue dans le wiki !
 	-	Il y a plusieurs groupes, 1 par promotions
 -	Codage :
 	-	Nous utiliserons https:// au lieu de http://
+<<<<<<< HEAD
 	-	Pour envoyer un message à tout les anciens, prendre tout les comptes disponibles
 -	DB : 
+=======
+-	BDD : 
+>>>>>>> origin/master
