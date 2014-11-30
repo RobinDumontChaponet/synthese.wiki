@@ -3,7 +3,6 @@ Bienvenue dans le wiki !
 ##Plan
 
 -	Introduction (Y)
--	Répartition des tâches (R)
 -	Etude de l’existant (Y)
 -	Etude approfondie des technologies à utiliser (P)
 -	Etude de la base de données (J)
@@ -25,6 +24,7 @@ Bienvenue dans le wiki !
     -  Description des vues (R)
     -  Sécurité (P)
 -	Charte graphique (R)
+-	Répartition des tâches (R)
 -	Conclusion (Y)
 
 ##Compte rendu des rendez-vous professionnels
