@@ -6,11 +6,11 @@ Bienvenue dans le wiki !
 -	Etude de l’existant (Y)
 -	Etude approfondie des technologies à utiliser (P)
 -	Etude de la base de données (J)
--	Analyse fonctionnelle (R)
-	-	Pré-réseau social
-	-	CSV
-	-	Recherche
-	-	Réseau social
+-	Analyse fonctionnelle
+	-	Pré-réseau social (P)
+	-	CSV (R)
+	-	Recherche (R)
+	-	Réseau social (P)
 -	Etude de l'architecture de l'application
 	-	Design pattern
 		-	Singleton (Y)
