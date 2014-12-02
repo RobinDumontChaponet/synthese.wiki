@@ -19,8 +19,8 @@ Tous les posts des différents groupes concernant une seule personne pourront se
 Les modifications de la base de données ne sont pas très importantes :
 *  GROUPE(id_groupe, nom_groupe,permissions)
 *  Appartient(id_groupe, id_login)
-*  POST(id_post,id_login, date,texte)
-*  commentaires(id_com,date,id_post,id_login)
+*  POST(id_post,id_login,id_groupe, date,texte)
+*  commentaires(id_com,date,id_post,id_login,texte)
 *  discussion(id_discussion,date_deb)
 *  membre_discu(id_discussion,id_login)
-*  message(id_message,date,id_login,message) 
+*  message(id_message,id_discussion,date,id_login,message) 
