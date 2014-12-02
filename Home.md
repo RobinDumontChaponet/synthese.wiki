@@ -9,8 +9,8 @@ Bienvenue dans le wiki !
 -	Analyse fonctionnelle (R)
 	-	CSV
 	-	Recherche
-        -       Pré-réseau social
-        -       Réseau social
+	-	Pré-réseau social
+	-	Réseau social
 -	Etude de l'architecture de l'application
 	-	Design pattern
 		-	Singleton (Y)
