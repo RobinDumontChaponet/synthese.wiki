@@ -37,7 +37,7 @@ Bienvenue dans le wiki !
 
 -	Définit : 1 Moderateur général
 -	Changements à faire dans rapport intermédiaire :
-	-	Enlever "Appel du" dans "Appel du sujet"
+	-	Enlever "Rappel du" dans "Rappel du sujet"
 	-	Parler de la gestions des anciens dans "Sujet"
 	-	Introduction (explique ce qu'il va y avoir dans le rapport) et Conclusion
 	-	Importation CSV :
