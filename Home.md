@@ -7,9 +7,9 @@ Bienvenue dans le wiki !
 -	Etude approfondie des technologies à utiliser (P)
 -	Etude de la base de données (J)
 -	Analyse fonctionnelle (R)
+	-	Pré-réseau social
 	-	CSV
 	-	Recherche
-	-	Pré-réseau social
 	-	Réseau social
 -	Etude de l'architecture de l'application
 	-	Design pattern
