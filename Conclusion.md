@@ -1,0 +1,9 @@
+En somme, nous pouvons dire que notre première étude nous a permis de cibler les points importants sur lesquels nous devons nous concentrer pour s'assurer de la réussite du projet. En effet, nous ne devons pas négliger la cohérence de notre réalisation avec les besoins attendus par le client. De plus, nous pouvons conclure que notre application doit s'adapter aux différentes contraintes tel que le temps.
+
+Une étude de l'existant nous a donné une idée claire du type d'application que nous devons développer. Grâce à cette étude de l'existant, nous avons pu profiter de l'experience d'autres personnes qui ont été confrontées à la réalisation ou à l'utilisation de ce genre d'application. Nous avons donc compris quels étaient les enjeux pour la réussite de notre projet.
+
+Nous avons également réussi à définir les technologies appropriées à utiliser et ce en se basant sur une analyse tenant compte de nos capacités personnelles et du type dueprojet. Nous n'avons pas oublié de parler de la sécurité que ce soit sur un niveau interne ou externe à l'application.
+
+En ce qui concerne nos réalisations, nous avons déjà implémenter la base de données après l'avoir étudiée. Nous avons également bien avancé en matière de programmation puisque nous avons codé une bonne partie des classes métiers ainsi que les DAO qui leur correspondent (31 fichiers php). Ces code peuvent êtres consultés à l'adresse donnée en introduction.
+
+Nos prochaines priorités se décomposent en deux parties essencielles. D'un côté, nous projetons de terminer les classes métier. D'un autre côté, il faudra terminer le CSV. Ainsi, nous aurons les bases nécessaires pour continuer à coder notre programme de façon à pouvoir le tester à chaque étape.
