@@ -1,23 +1,23 @@
-#Base de donnée
+#Base de donnÃ©e
 
-La base de données a été en partie reprise de celle ayant été créée par le précédent groupe ayant fait ce sujet.
-Des incohérences étaient présentes dans le schéma E/A que nous avons récupéré, nous avons donc procédé à une amélioration de cette dernière.
+La base de donnÃ©es a Ã©tÃ© en partie reprise de celle ayant Ã©tÃ© crÃ©Ã©e par le prÃ©cÃ©dent groupe ayant fait ce sujet.
+Des incohÃ©rences Ã©taient prÃ©sentes dans le schÃ©ma E/A que nous avons rÃ©cupÃ©rÃ©, nous avons donc procÃ©dÃ© Ã  une amÃ©lioration de cette derniÃ¨re.
 
-###Changements effectués par rapport à l'ancien Schéma E/A
+###Changements effectuÃ©s par rapport Ã  l'ancien SchÃ©ma E/A
 
-- Les attributs Promo1 et Promo 2 ont été retirés de "Ancien_Etudiant" (renommé Ancien) au profit d'une table supplémentaire nommé "Promotion".
-- imageProfil et imageTrombi ont été ajoutés à "Ancien" afin de sauvegarder les images dans la DB.
-- Les tables "Utilisateur" et "Profil" ont été supprimés afin d'obtenir "Compte" contenant un Nom de Compte et un Mot de Passe et "TypeProfil" contenant seulement le libelle d'un profil.
-- Le lien entre "Dpt_IUT" et Utilisateur a été supprimé pour cause de redondance.
-- La manière dont "Diplome_DUT" été rattaché à "Ancien_Etudiant" sous entendait qu'un étudiant pouvait obtenir son diplôme sans pour autant avoir étudié.
-	- Nous avons donc créé un lien entre "DiplomeDUT", "DerpartementIUT", "Promotion" et "Ancien" ce qui permet d'obtenir un historique des années d'études d'un ancien.
-- La table "Personne" a été créé de manière à ce qu'une personne puisse avoir un compte sans pour autant être un ancien (Professeur ou Admin).
-- Suppression de la table "Stage_Salle", les salles étant les mêmes pour chaque événements.
-- Changements dans une grande partie des cardinalités
+- Les attributs Promo1 et Promo 2 ont Ã©tÃ© retirÃ©s de "Ancien_Etudiant" (renommÃ© Ancien) au profit d'une table supplÃ©mentaire nommÃ© "Promotion".
+- imageProfil et imageTrombi ont Ã©tÃ© ajoutÃ©s Ã  "Ancien" afin de sauvegarder les images dans la DB.
+- Les tables "Utilisateur" et "Profil" ont Ã©tÃ© supprimÃ©es afin d'obtenir "Compte" contenant un Nom de Compte et un Mot de Passe et "TypeProfil" contenant seulement le libellÃ© d'un profil.
+- Le lien entre "Dpt_IUT" et Utilisateur a Ã©tÃ© supprimÃ© pour cause de redondance.
+- La maniÃ¨re dont "Diplome_DUT" Ã©tait rattachÃ© Ã  "Ancien_Etudiant" sous-entendait qu'un Ã©tudiant pouvait obtenir son diplÃ´me sans avoir Ã©tudiÃ©.
+	- Nous avons donc crÃ©Ã© un lien entre "DiplomeDUT", "DerpartementIUT", "Promotion" et "Ancien", ce qui permet d'obtenir un historique des annÃ©es d'Ã©tudes d'un ancien.
+- La table "Personne" a Ã©tÃ© crÃ©Ã©e de maniÃ¨re Ã  ce qu'une personne puisse avoir un compte sans pour autant Ãªtre un ancien (Professeur ou Admin).
+- Suppression de la table "Stage_Salle", les salles Ã©tant les mÃªmes pour chaque Ã©vÃ©nements.
+- Changements dans une grande partie des cardinalitÃ©s
 
 
-###Schéma Entité/Associations final
+###SchÃ©ma EntitÃ©/Associations final
 ![schemaEA](https://raw.githubusercontent.com/RobinDumontChaponet/synthese/master/schemaEA.png)
 
-###Schéma généré par PHPMyAdmin (Schéma concepteur PHPMyAdmin)
+###SchÃ©ma gÃ©nÃ©rÃ© par PHPMyAdmin (SchÃ©ma concepteur PHPMyAdmin)
 ![schema](https://raw.githubusercontent.com/RobinDumontChaponet/synthese/master/db.png)
