@@ -10,4 +10,3 @@ Une autre méthode pour remédier au problèmes des instanciations multiples ser
 Diagramme UML
 
 Voici un diagramme UML accompagné du code de la méthode getInstance (méthode du pattern singleton) afin d'illustrer ce qui est mentionné ci-dessus.
-
