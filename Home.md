@@ -1,5 +1,4 @@
 Bienvenue dans le wiki !
-#Rendre le compte rendu le 03/12/2014 - 12h
 ##Plan
 
 -	Introduction (Y)
@@ -31,8 +30,28 @@ Bienvenue dans le wiki !
 
 ##Compte rendu des rendez-vous professionnels
 
-####05/12/2014	-	15h-16h (A confirmer)
+####05/12/2014	-	14h45
 
+Essayer de contacter Mme Intrator afin de définir un RDV avec le professionnel
+
+-	Analyse fonctionnelle légère
+
+-	Gestion des droits, des événements (comment est-ce géré ? / En ce qui concerne la modification)
+-	Recherche : Recherche des anciens (ajouter une prévisualisation de la recherche, analyse fonctionnelle)
+-	Ajouter quelque part :
+	-	Comment s'effectue la modification d'un ancien ?
+
+-	Rapport :
+	-	Page 12 : Import CSV : Régler le problème des séparateurs (nous avons défini comment cela sera gérée)
+	-	Page 12 : Détailler tous les messages d'erreurs pour le CSV
+	-	Page 13 : Pouvoir voir un ~~profil~~ --> Pouvoir voir un ancien
+	-	Page 24 - 25 : Corriger les fautes d'orthographe ("toutjours", etc.)
+	-	Ajouter des vues/exemples pour la charte graphique
+	-	Programmation de l'application reflète l'analyse fonctionnelle
+	
+-	Gantt :
+	-	A la place de "Cahier des charges" mettre "Analyse fonctionnelle"
+	
 ####28/11/2014	-	14h30
 
 -	Définit : 1 Moderateur général
@@ -54,4 +73,3 @@ Bienvenue dans le wiki !
 -	Codage :
 	-	Nous utiliserons https:// au lieu de http://
 	-	Pour envoyer un message à tout les anciens, prendre tout les comptes disponibles
--	DBB : 
