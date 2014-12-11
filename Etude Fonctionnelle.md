@@ -17,6 +17,7 @@ Précondition : Etre connecté au site avec un compte
 		
 		
 /* TEST 2 */
+
 -------------------------------------------------------------------------------------------
 
 ##Connexion :
