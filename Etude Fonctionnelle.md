@@ -26,7 +26,7 @@ Précondition : Etre connecté au site avec un compte
 -	Professeur
 -	Ancien
 
-###Cas d'utilisation utilisés:
+###Cas d'utilisations:
 -	Profil
 -	Promos
 -	Recherche
@@ -58,9 +58,62 @@ Précondition : Etre connecté au site avec un compte
 	-	Le site déconnecte l'utilisateur et ferme sa session
 	-	Le site renvoie l'utilisateur sur la page de connexion
 	-	Aller sur la page Connexion
+-	Fin si
 -	Le cas d'utilisation s'arrête
 
 ##Profil
+-	Ce cas d'utilisation d'écrit le processus par lequel l'utilisateur a son profil
+
+###Acteurs
+-	Professeur
+-	Ancien
+
+###Cas d'utilisations :
+-	Modification
+
+###Scénario :
+-	Le cas d'utilisation démarre sur la page Profil
+-	Le site va afficher les informations relative à la personne connecté
+-	L'utilisateur peut voir ses informations
+-	L'utilisateur va selectionner une action
+-	Tant que l'utilisateur ne se déconnecte pas
+-	Si l'utilisateur clique sur son "Nom"
+	-	L'utilisateur peut modifier son "Nom"
+	-	L'utilisateur entre une valeur
+	-	Le site vérifie cette valeur
+	-	L'utilisateur clique sur "Enregistrer les modifications"
+	-	Le site enregistre les modifications
+-	Sinon si l'utilisateur clique sur son "Adresse"
+	-	L'utilisateur peut modifier son "Adresse"
+	-	L'utilisateur entre une valeur
+	-	Le site vérifie cette valeur
+	-	L'utilisateur clique sur "Enregistrer les modifications"
+	-	Le site enregistre les modifications
+-	Sinon si l'utilisateur clique sur son "Adresse mail"
+	-	L'utilisateur peut modifier son "Adresse mail"
+	-	L'utilisateur entre une valeur
+	-	Le site vérifie cette valeur (si c'est une adresse mail valide)
+	-	L'utilisateur clique sur "Enregistrer les modifications"
+	-	Le site enregistre les modifications
+-	Sinon si l'utilisateur clique sur une information de son ou ses "Diplôme(s)"
+	-	L'utilisateur peut modifier les informations de son "Diplôme"
+	-	L'utilisateur entre la ou les valeur(s)
+	-	Le site vérifie cette ou ces valeur(s)
+	-	L'utilisateur clique sur "Enregistrer les modifications"
+	-	Le site enregistre les modifications	
+-	Sinon si l'utilisateur clique sur l'ajout d'un "Diplômes"
+	-	Le site affiche une nouvelle ligne de Diplome
+	-	L'utilisateur complète les informations relative à son Diplome (domaine, libelle)
+	-	L'utilisateur clique sur "Enregistrer les modifications"
+	-	Le site enregistre les modifications
+-	Sinon si l'utilisateur clique sur la suppression d'un "Diplôme"
+	-	
+
+
+-	Fin si
+-	Le cas d'utilisation s'arrête
+
+
 ##Promotions
 ##Événements
 ##Recherche
