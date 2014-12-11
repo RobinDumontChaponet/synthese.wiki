@@ -72,7 +72,11 @@ Précondition : Etre connecté au site avec un compte
 -	Ancien
 
 ###Cas d'utilisations :
+-	Ajout
 -	Modification
+-	Suppresion
+-	Ajouter Entreprise
+-	Ajouter Diplome
 
 ###Scénario :
 -	Le cas d'utilisation démarre sur la page Profil
@@ -83,35 +87,66 @@ Précondition : Etre connecté au site avec un compte
 -	Si l'utilisateur clique sur son "Nom"
 	-	L'utilisateur peut modifier son "Nom"
 	-	L'utilisateur entre une valeur
-	-	Le site vérifie cette valeur
 	-	L'utilisateur clique sur "Enregistrer les modifications"
-	-	Le site enregistre les modifications
+	-	Utilisation de **modification**
+	-	Le site vérifie cette valeur
+	-	Le site enregistre les modifications si la valeur est correcte
 -	Sinon si l'utilisateur clique sur son "Adresse"
 	-	L'utilisateur peut modifier son "Adresse"
 	-	L'utilisateur entre une valeur
-	-	Le site vérifie cette valeur
 	-	L'utilisateur clique sur "Enregistrer les modifications"
-	-	Le site enregistre les modifications
+	-	Utilisation de **modification**
+	-	Le site vérifie cette valeur
+	-	Le site enregistre les modifications si les valeurs sont correctes
 -	Sinon si l'utilisateur clique sur son "Adresse mail"
 	-	L'utilisateur peut modifier son "Adresse mail"
 	-	L'utilisateur entre une valeur
-	-	Le site vérifie cette valeur (si c'est une adresse mail valide)
 	-	L'utilisateur clique sur "Enregistrer les modifications"
-	-	Le site enregistre les modifications
+	-	Utilisation de **modification**
+	-	Le site vérifie cette valeur (si c'est une adresse mail valide)
+	-	Le site enregistre les modifications si la valeur est correcte
 -	Sinon si l'utilisateur clique sur une information de son ou ses "Diplôme(s)"
 	-	L'utilisateur peut modifier les informations de son "Diplôme"
 	-	L'utilisateur entre la ou les valeur(s)
-	-	Le site vérifie cette ou ces valeur(s)
 	-	L'utilisateur clique sur "Enregistrer les modifications"
-	-	Le site enregistre les modifications	
+	-	Utilisation de **modification**
+	-	Le site vérifie cette ou ces valeur(s)
+	-	Le site enregistre les modifications si les valeurs sont correctes
 -	Sinon si l'utilisateur clique sur l'ajout d'un "Diplômes"
 	-	Le site affiche une nouvelle ligne de Diplome
-	-	L'utilisateur complète les informations relative à son Diplome (domaine, libelle)
-	-	L'utilisateur clique sur "Enregistrer les modifications"
-	-	Le site enregistre les modifications
+	-	Si le diplome existe déjà dans la liste
+		-	L'utilisateur selectionne le diplome recherché
+		-	L'utilisateur clique sur "Enregistrer les modifications"
+		-	Utilisation de **ajout**
+	-	Sinon
+		-	L'utilisateur peut ajouter un nouveau diplome
+		-	Aller vers **Ajouter Diplome**
 -	Sinon si l'utilisateur clique sur la suppression d'un "Diplôme"
-	-	
-
+	-	Le site affiche une confirmation
+	-	L'utilisateur confirme ou refuse
+	-	Si l'utilisateur confirme la suppression
+		-	Utilisation de **suppression**
+-	Sinon si l'utilisateur clique sur une information de son ou ses "Entreprise(s)"
+	-	L'utilisateur peut modifier les informations de son "Entreprise"
+	-	L'utilisateur entre la ou les valeur(s)
+	-	L'utilisateur clique sur "Enregistrer les modifications"
+	-	Utilisation de **modification**
+	-	Le site vérifie cette ou ces valeur(s)
+	-	Le site enregistre les modifications si les valeurs sont correctes
+-	Sinon si l'utilisateur clique sur l'ajout d'une "Entreprise"
+	-	Le site affiche une nouvelle ligne de Entreprise
+	-	Si l'entreprise existe déjà dans la liste
+		-	L'utilisateur selectionne l'entreprise recherché
+		-	L'utilisateur clique sur "Enregistrer les modifications"
+		-	Utilisation de **ajout**
+	-	Sinon
+		-	L'utilisateur peut ajouter une nouvelle entreprise
+		-	Aller vers la page **Ajouter Entreprise**
+-	Sinon si l'utilisateur clique sur la suppression d'un "Diplôme"
+	-	Le site affiche une confirmation
+	-	L'utilisateur confirme ou refuse
+	-	Si l'utilisateur confirme la suppression
+		-	Utilisation de **suppression**
 
 -	Fin si
 -	Le cas d'utilisation s'arrête
@@ -119,6 +154,14 @@ Précondition : Etre connecté au site avec un compte
 -------------------------------------------------------------------------------------------
 
 ##Promotions
+
+	-	L'utilisateur complète les informations relative à son Entreprise (nom, adresse, code postal, ville, cedex, pays, telephone, codeAPE)
+	-	Le site vérifie cette valeur
+	-	Le site enregistre les modifications si les valeurs sont correctes
+	
+	-	L'utilisateur complète les informations relative à son Diplome (domaine, libelle)
+	-	Le site vérifie les valeur
+	-	Le site enregistre les modifications si les valeurs sont correctes
 
 -------------------------------------------------------------------------------------------
 
