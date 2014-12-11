@@ -61,6 +61,7 @@ Précondition : Etre connecté au site avec un compte
 -	Fin si
 -	Le cas d'utilisation s'arrête
 
+
 ##Profil
 -	Ce cas d'utilisation d'écrit le processus par lequel l'utilisateur a son profil
 
