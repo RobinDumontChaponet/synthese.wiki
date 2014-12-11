@@ -209,14 +209,14 @@
 -	Ajout
 
 ###Scénario
-	-	Le cas d'utilisation démarre lorsque l'utilisateur est envoyer sur la page d'ajout d'un Diplome
-	-	L'utilisateur complète les informations relative à son Diplome (domaine, libelle)
-	-	Le site vérifie les valeur
-		-	Si les valeurs sont correctes
-			-	Le site enregistre une nouveau Diplome dans la base de donnée
-			-	Utilisation de **ajout**
-		-	Sinon le site affiche une erreur sur la page où il est appelé
-		-	Fin si
+-	Le cas d'utilisation démarre lorsque l'utilisateur est envoyer sur la page d'ajout d'un Diplome
+-	L'utilisateur complète les informations relative à son Diplome (domaine, libelle)
+-	Le site vérifie les valeur
+	-	Si les valeurs sont correctes
+		-	Le site enregistre une nouveau Diplome dans la base de donnée
+		-	Utilisation de **ajout**
+	-	Sinon le site affiche une erreur sur la page où il est appelé
+	-	Fin si
 -	Le cas d'utilisation s'arrête
 	
 -------------------------------------------------------------------------------------------
