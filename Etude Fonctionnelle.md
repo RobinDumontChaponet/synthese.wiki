@@ -252,7 +252,7 @@
 	
 -------------------------------------------------------------------------------------------
 
-##Toutes les promotions
+##Promotions
 -	Ce cas d'utilisation décrit le processus par lequel l'utilisateur peut consulter les promotions existantes
 
 ###Acteurs
@@ -353,8 +353,6 @@
 -	Professeur
 -	Ancien
 
-###Cas d'utilisation
--	
 ###Scénario
 -	Le cas d'utilisation démarre sur la page Messages
 -	Le site va afficher les derniers messages de l'utilisateur
