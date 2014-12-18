@@ -468,6 +468,7 @@
 	-	L'utilisateur peut consulter un message envoyé
 -	Fin si
 -	Le cas d'utilisation s'arrête
+
 -------------------------------------------------------------------------------------------
 
 ##Message - Supprimer
