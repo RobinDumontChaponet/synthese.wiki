@@ -286,9 +286,55 @@
 -	Professeur
 -	Ancien
 
+###Cas d'utilisations
+-	Evénement - Se désinscrire
+-	Evénement - Voir
+
 ###Scénario
 -	Le cas d'utilisation démarre sur la page Evénement
--	Le site affiche 
+-	Le site affiche une vue en fonction des acteurs
+-	Le site affiche les événements où l'utilisateur est inscrit - Précondition : Acteur = Ancien
+	-	Si l'utilisateur clique sur un événement auquel il est inscrit
+		-	Utilisation **Evénement - Voir**
+	-	Sinon si l'utilisateur clique sur "Se désinscrire"
+		-	Utilisation de *Evénement - Se désinscrire**
+	
+-------------------------------------------------------------------------------------------	
+
+##Evénement - Se désinscrire
+
+###Acteurs
+-	Ancien
+
+###Cas d'utilisation
+-	Événements
+
+###Scénario
+-	Le cas d'utilisation démarre lors de l'appel de **Evénement - Se désinscrire**
+-	Le site récupère l'événement concerné
+-	Le site désincrit l'utilisateur de l'événement
+-	Le site recharge la page "Événements"
+-	Le cas d'utilisation s'arrête
+
+-------------------------------------------------------------------------------------------
+
+##Evénement - Voir
+
+###Acteurs
+-	Administrateur
+-	Professeur
+-	Ancien
+
+###Cas d'utilisation
+-	Evénement - Se désinscrire
+
+###Scénario
+-	Le cas d'utilisation démarre lors de l'appel de **Evénement - Voir**
+-	Le site affiche les détails de l'événements
+-	L'utilisateur peut consulter les informations
+-	Si l'utilisateur clique sur "Se désinscrire" - Précondition : Acteur = Ancien
+	-	Utilisation de **Evénement - Se désinscrire**
+-	Le cas d'utilisation s'arrête
 
 -------------------------------------------------------------------------------------------
 
