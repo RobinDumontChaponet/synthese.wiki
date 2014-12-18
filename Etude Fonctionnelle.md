@@ -423,7 +423,7 @@
 -	Si l'utilisateur clique sur un des champs suivants : "Travail actuellement"
 	-	L'utilisateur peut cocher la case, ex : "[X]" ou "[ ]"
 	-	L'utilisateur clique sur "Rechercher"
-	-	Le site recherche dans la base de données avec un LIKE en SQL, et affiche les anciens concernés
+	-	Le site recherche dans la base de données, et affiche les anciens concernés
 -	Si une recherche est effectué et que un ou des anciens sont affichés
 	-	L'utilisateur peut selectionner un ou plusieurs anciens	- Précondition : Acteur = Administrateur ou Professeur
 		-	L'utilisateur peut exporter les adresses mail des anciens selectionnés
