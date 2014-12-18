@@ -179,7 +179,7 @@
 -------------------------------------------------------------------------------------------
 
 ##Ajouter Entreprise
--	Ce cas d'utilisation décrit le processus par lequel le site ajoute une entreprise dans la base de donnée
+-	Ce cas d'utilisation décrit le processus par lequel le site ajoute une entreprise dans la base de données
 
 ###Acteurs :
 -	Administrateur
@@ -194,7 +194,7 @@
 -	L'utilisateur complète les informations relative à son Entreprise (nom, adresse, code postal, ville, cedex, pays, telephone, codeAPE)
 -	Le site vérifie les valeur(s)
 -	Si les valeurs sont correctes
-	-	Le site enregistre une nouvelle entreprise dans la base de donnée
+	-	Le site enregistre une nouvelle entreprise dans la base de données
 	-	Utilisation de **ajout**
 -	Sinon
 	-	Le site affiche une erreur sur la page où il est appelé
@@ -204,7 +204,7 @@
 -------------------------------------------------------------------------------------------
 
 ##Ajouter Diplome 
--	Ce cas d'utilisation décrit le processus par lequel le site ajoute un diplome dans la base de donnée
+-	Ce cas d'utilisation décrit le processus par lequel le site ajoute un diplome dans la base de données
 
 ###Acteurs :
 -	Administrateur
@@ -219,7 +219,7 @@
 -	L'utilisateur complète les informations relative à son Diplome (domaine, libelle)
 -	Le site vérifie les valeur
 -	Si les valeurs sont correctes
-	-	Le site enregistre une nouveau Diplome dans la base de donnée
+	-	Le site enregistre une nouveau Diplome dans la base de données
 	-	Utilisation de **ajout**
 -	Sinon
 	-	Le site affiche une erreur sur la page où il est appelé
@@ -423,7 +423,7 @@
 -	Si l'utilisateur clique sur un des champs suivants : "Travail actuellement"
 	-	L'utilisateur peut cocher la case, ex : "[X]" ou "[ ]"
 	-	L'utilisateur clique sur "Rechercher"
-	-	Le site recherche dans la base de donnée avec un LIKE en SQL, et affiche les anciens concernés
+	-	Le site recherche dans la base de données avec un LIKE en SQL, et affiche les anciens concernés
 -	Si une recherche est effectué et que un ou des anciens sont affichés
 	-	L'utilisateur peut selectionner un ou plusieurs anciens	- Précondition : Acteur = Administrateur ou Professeur
 		-	L'utilisateur peut exporter les adresses mail des anciens selectionnés
