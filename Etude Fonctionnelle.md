@@ -170,10 +170,10 @@
 ###Scénario
 -	Le cas d'utilisation démarre lorsque il y appel de **modification**
 -	Le site vérifie la ou les valeur(s) donnée(s) en paramètre
-	-	Si les valeurs sont correctes
-			-	Le site enregistre les modifications
-	-	Sinon le site affiche une erreur sur la page où il est appelé
-	-	Fin si
+-	Si les valeurs sont correctes
+	-	Le site enregistre les modifications
+-	Sinon le site affiche une erreur sur la page où il est appelé
+-	Fin si
 -	Le cas d'utilisation s'arrête
 
 -------------------------------------------------------------------------------------------
@@ -279,6 +279,16 @@
 -------------------------------------------------------------------------------------------
 
 ##Événements
+-	Ce cas d'utilisation décrit le processus par lequel l'utilisateur peut consulter les événements disponibles
+
+###Acteurs
+-	Administrateur
+-	Professeur
+-	Ancien
+
+###Scénario
+-	Le cas d'utilisation démarre sur la page Evénement
+-	Le site affiche 
 
 -------------------------------------------------------------------------------------------
 
@@ -289,8 +299,6 @@
 -	Administrateur
 -	Professeur
 -	Ancien
-
-###Cas d'utilisation
 
 ###Scénario
 -	Le cas d'utilisation démarre sur la page Recherche
@@ -345,7 +353,7 @@
 
 -------------------------------------------------------------------------------------------
 
-##Messages
+##Messages	-	Se pose des questions
 -	Ce cas d'utilisation décrit le processus par lequel un utilisateur peut consulter ou envoyer ses messages
 
 ###Acteurs
