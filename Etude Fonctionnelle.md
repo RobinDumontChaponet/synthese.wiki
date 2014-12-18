@@ -437,7 +437,7 @@
 
 -------------------------------------------------------------------------------------------
 
-##Messages	-	Se pose des questions
+##Messages
 -	Ce cas d'utilisation décrit le processus par lequel un utilisateur peut consulter ou envoyer ses messages
 
 ###Acteurs
@@ -445,14 +445,53 @@
 -	Professeur
 -	Ancien
 
+###Cas d'utilisation
+-	Message - Supprimer
+-	Message - Envoyer un message
+
 ###Scénario
 -	Le cas d'utilisation démarre sur la page Messages
--	Le site va afficher les derniers messages de l'utilisateur
+-	Le site va afficher les "Messages reçus" de l'utilisateur
 -	L'utilisateur va selectionner une action
 -	Tant que l'utilisateur ne se déconnecte pas
--	Si l'utilisateur clique sur "Envoyer un message"
-	-	Le site affiche une page de composition de message
-	-	L'utilisateur peut renseigner
+-	Si l'utilisateur clique sur "Message - Envoyer un message"
+	-	Utilisation de **Envoyer un message**
+-	Sinon si l'utilisateur clique sur "Messages reçus"
+	-	Le site affiche les messages reçus de l'utilisateur
+	-	L'utilisateur peut consulter un message reçu
+	-	L'utilisateur peut selectionner un ou plusieurs messages
+		-	Si l'utilisateur clique sur supprimer
+			-	Utilisation de **Message - Supprimer**
+		-	Fin si
+-	Sinon si l'utilisateur clique sur "Messages envoyés"
+	-	Le site affiche les messages envoyés par l'utilisateur
+	-	L'utilisateur peut consulter un message envoyé
+-	Fin si
+-	Le cas d'utilisation s'arrête
+-------------------------------------------------------------------------------------------
+
+##Message - Supprimer
+-	Ce cas d'utilisation décrit le processus par lequel un message est supprimé
+
+###Scénario
+-	Le cas d'utilisation démarre lors de l'appel de "Message - Supprimer"
+-	Le site va supprimer le ou les messages selectionnés lors de l'appel
+-	Le site recharge la page "Messages"
+-	Le cas d'utilisation s'arrête
+
+-------------------------------------------------------------------------------------------
+
+##Message - Envoyer un message
+-	Ce cas d'utilisation décrit le processus par lequel un message est composé
+
+###Scénario
+-	Le cas d'utilisation démarre lors de l'appel de "Message - Envoyer un message"
+-	Le site va afficher une page de composition de message
+-	L'utilisateur peut remplir un ou des destinataires
+-	L'utilisateur écrit son message
+-	L'utilisateur clique sur "Envoyer"
+-	Le site recharge la page "Messages" avec une confirmation d'envoie
+-	Le cas d'utilisation s'arrête
 
 -------------------------------------------------------------------------------------------
 
