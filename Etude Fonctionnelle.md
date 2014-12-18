@@ -51,7 +51,7 @@
 -------------------------------------------------------------------------------------------
 
 ##Profil
--	Ce cas d'utilisation d'écrit le processus par lequel l'utilisateur voit son profil
+-	Ce cas d'utilisation décrit le processus par lequel l'utilisateur voit son profil
 
 ###Acteurs
 -	Professeur
@@ -67,7 +67,7 @@
 ###Scénario :
 -	Le cas d'utilisation démarre sur la page Profil
 -	Le site va afficher les informations relative à la personne connecté
--	L'utilisateur peut voir ses informations
+-	L'utilisateur peut consulter ses informations
 -	L'utilisateur va selectionner une action
 -	Tant que l'utilisateur ne se déconnecte pas
 -	Si l'utilisateur clique sur son "Nom"
@@ -136,6 +136,7 @@
 -	Sinon si l'utilisateur coche "Recevoir la newsletter"
 	-	L'utilisateur clique sur "Enregistrer les modifications"
 	-	Utilisation de **modification**
+	-	Le site enverra désormais une newsletter
 -	Fin si
 -	Le cas d'utilisation s'arrête
 
@@ -176,6 +177,7 @@
 -------------------------------------------------------------------------------------------
 
 ##Ajouter Entreprise
+-	Ce cas d'utilisation décrit le processus par lequel le site ajoute une entreprise dans la base de donnée
 
 ###Acteurs :
 -	Administrateur
@@ -199,6 +201,7 @@
 -------------------------------------------------------------------------------------------
 
 ##Ajouter Diplome 
+-	Ce cas d'utilisation décrit le processus par lequel le site ajoute un diplome dans la base de donnée
 
 ###Acteurs :
 -	Administrateur
@@ -222,6 +225,20 @@
 -------------------------------------------------------------------------------------------
 
 ##Promotions
+-	Ce cas d'utilisation décrit le processus par lequel l'utilisateur voit les promotions
+
+###Acteurs
+
+###Cas d'utilisation
+
+###Scénario
+-	Le cas d'utilisation démarre sur la page Promotions
+-	Le site affiche la promotion relative à l'utilisateur
+-	Le site affiche un menu légérement différent
+-	L'utilisateur peut consulter les informations de la promotion à laquelle il est rattaché
+-	L'utilisateur va selectionner une action
+-	Tant que l'utilisateur ne se déconnecte pas
+-	
 
 -------------------------------------------------------------------------------------------
 
@@ -229,7 +246,66 @@
 
 -------------------------------------------------------------------------------------------
 
-##Recherche
+##Recherche d'un ancien
+-	Ce cas d'utilisation décrit le processus par lequel l'utilisateur peut effectuer une recherche d'un ancien
+
+###Acteurs
+-	Administrateur
+-	Professeur
+-	Ancien
+
+###Cas d'utilisation
+
+###Scénario
+-	Le cas d'utilisation démarre sur la page Recherche
+-	Le site affiche un formulaire de recherche
+-	L'utilisateur va remplir un ou plusieurs champs de recherches parmis les suivants
+-	Tant que l'utilisateur ne se déconnecte pas
+-	Si l'utilisateur clique sur "Rechercher" sans que le ou les champs soient remplis
+	-	Le site affiche un message d'erreur : "Aucuns champ(s) n'a été renseigné"
+	-	L'utilisateur peut recommencer une recherche
+-	Si l'utilisateur clique sur un des champs suivants : "Prénom"
+	-	L'utilisateur peut saisir une valeur, ex : "Pierre"
+	-	L'utilisateur clique sur "Rechercher"
+	-	Le site recherche dans la base de donnée avec un LIKE en SQL, et affiche les anciens concernés
+-	Si l'utilisateur clique sur un des champs suivants : "Nom"
+	-	L'utilisateur peut saisir une valeur, ex : "Laroche"
+	-	L'utilisateur clique sur "Rechercher"
+	-	Le site recherche dans la base de donnée avec un LIKE en SQL, et affiche les anciens concernés
+-	Si l'utilisateur clique sur un des champs suivants : "Promotion"
+	-	L'utilisateur peut saisir une valeur, ex : "1985 - 1889"
+	-	L'utilisateur clique sur "Rechercher"
+	-	Le site recherche dans la base de donnée avec un LIKE en SQL, et affiche les anciens concernés
+-	Si l'utilisateur clique sur un des champs suivants : "Spécialisation"
+	-	L'utilisateur peut saisir une valeur, ex : "BDD"
+	-	L'utilisateur clique sur "Rechercher"
+	-	Le site recherche dans la base de donnée avec un LIKE en SQL, et affiche les anciens concernés
+-	Si l'utilisateur clique sur un des champs suivants : "Type de Spécialisation"
+	-	L'utilisateur peut saisir une valeur, ex : "Réseau" ou "Base de Données"
+	-	L'utilisateur clique sur "Rechercher"
+	-	Le site recherche dans la base de donnée avec un LIKE en SQL, et affiche les anciens concernés
+-	Si l'utilisateur clique sur un des champs suivants : "Diplome post-DUT"
+	-	L'utilisateur peut saisir une valeur, ex : "Ingénieur informatique"
+	-	L'utilisateur clique sur "Rechercher"
+	-	Le site recherche dans la base de donnée avec un LIKE en SQL, et affiche les anciens concernés
+-	Si l'utilisateur clique sur un des champs suivants : "Etablissement post-DUT"
+	-	L'utilisateur peut saisir une valeur, ex : "Telecom Nancy"
+	-	L'utilisateur clique sur "Rechercher"
+	-	Le site recherche dans la base de donnée avec un LIKE en SQL, et affiche les anciens concernés
+-	Si l'utilisateur clique sur un des champs suivants : "Travail actuellement"
+	-	L'utilisateur peut cocher la case, ex : "[X]" ou "[ ]"
+	-	L'utilisateur clique sur "Rechercher"
+	-	Le site recherche dans la base de donnée avec un LIKE en SQL, et affiche les anciens concernés
+-	Si une recherche est effectué et que un ou des anciens sont affichés
+	-	L'utilisateur peut selectionner un ou plusieurs anciens	- Précondition : Acteur = Administrateur ou Professeur
+		-	L'utilisateur peut exporter les adresses mail des anciens selectionnés
+			-	Le site exporte les adresses mail des anciens
+		-	L'utilisateur peut envoyer un message groupé à tout les anciens selectionnés
+	-	L'utilisateur peut selectionner un ancien et consulter son profil
+		-	Le site affiche le profil de l'ancien selectionné
+-	Fin si
+-	Le cas d'utilisation s'arrête
+
 
 -------------------------------------------------------------------------------------------
 
@@ -238,5 +314,17 @@
 -------------------------------------------------------------------------------------------
 
 ##Aide
+-	Ce cas d'utilisation décrit le processus par lequel un utilisateur peut afficher une aide sur les pages du site
+
+###Acteurs
+-	Administrateur
+-	Professeur
+-	Ancien
+
+###Scénario
+-	Le cas d'utilisation démarre lorsque l'utilisateur clique sur "Aide" disponible sur toutes les pages
+-	Le site va afficher des informations supplémentaire en fonction des informations présentes sur la page afin d'aider l'utilisateur
+-	L'utilisateur peut désactiver les aides en appuyant à nouveau sur "Aide"
+-	Le cas d'utilisation s'arrête
 
 -------------------------------------------------------------------------------------------
