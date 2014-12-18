@@ -12,7 +12,8 @@
 
 ###Cas d'utilisations:
 -	Profil
--	Promos
+-	Promotion
+-	Promotions
 -	Recherche
 -	Événements
 -	Messages
@@ -28,19 +29,20 @@
 -	L'utilisateur va selectionner une action
 -	Tant que l'utilisateur ne se déconnecte pas
 -	Si l'utilisateur selectionne Profil - Précondition : Acteur = Ancien ou Professeur
-	-	Aller sur la page Profil
+	-	Aller sur la page **Profil**
 -	Sinon si l'utilisateur selectionne Promotions
-	-	Aller sur la page Promotions
+	-	Aller sur la page **Promotion** - Précondition : Acteur = Ancien
+	-	Aller sur la page **Promotions** - Précondition : Acteur = Professeur ou Administrateur
 -	Sinon si l'utilisateur selectionne Recherche
-	-	Aller sur la page Recherche
+	-	Aller sur la page **Recherche**
 -	Sinon si l'utilisateur selectionne Événements
-	-	Aller sur la page Événements
+	-	Aller sur la page **Événements**
 -	Sinon si l'utilisateur selectionne Messages
-	-	Aller sur la page Messages
+	-	Aller sur la page **Messages**
 -	Sinon si l'utilisateur selectionne Paramètres
-	-	Aller sur la page Paramètres
+	-	Aller sur la page **Paramètres**
 -	Sinon si l'utilisateur selectionne Aide
-	-	Aller sur la page Aide
+	-	Aller sur la page **Aide**
 -	Sinon si l'utilisateur selectionne Deconnexion
 	-	Le site déconnecte l'utilisateur et ferme sa session
 	-	Le site renvoie l'utilisateur sur la page de connexion
@@ -51,7 +53,7 @@
 -------------------------------------------------------------------------------------------
 
 ##Profil
--	Ce cas d'utilisation décrit le processus par lequel l'utilisateur voit son profil
+-	Ce cas d'utilisation décrit le processus par lequel l'utilisateur peut consulter son profil
 
 ###Acteurs
 -	Professeur
@@ -191,11 +193,12 @@
 -	Le cas d'utilisation démarre lorsque l'utilisateur est envoyer sur la page d'ajout d'une Entreprise
 -	L'utilisateur complète les informations relative à son Entreprise (nom, adresse, code postal, ville, cedex, pays, telephone, codeAPE)
 -	Le site vérifie les valeur(s)
-	-	Si les valeurs sont correctes
-		-	Le site enregistre une nouvelle entreprise dans la base de donnée
-		-	Utilisation de **ajout**
-	-	Sinon le site affiche une erreur sur la page où il est appelé
-	-	Fin si
+-	Si les valeurs sont correctes
+	-	Le site enregistre une nouvelle entreprise dans la base de donnée
+	-	Utilisation de **ajout**
+-	Sinon
+	-	Le site affiche une erreur sur la page où il est appelé
+-	Fin si
 -	Le cas d'utilisation s'arrête
 
 -------------------------------------------------------------------------------------------
@@ -215,30 +218,63 @@
 -	Le cas d'utilisation démarre lorsque l'utilisateur est envoyer sur la page d'ajout d'un Diplome
 -	L'utilisateur complète les informations relative à son Diplome (domaine, libelle)
 -	Le site vérifie les valeur
-	-	Si les valeurs sont correctes
-		-	Le site enregistre une nouveau Diplome dans la base de donnée
-		-	Utilisation de **ajout**
-	-	Sinon le site affiche une erreur sur la page où il est appelé
-	-	Fin si
+-	Si les valeurs sont correctes
+	-	Le site enregistre une nouveau Diplome dans la base de donnée
+	-	Utilisation de **ajout**
+-	Sinon
+	-	Le site affiche une erreur sur la page où il est appelé
+-	Fin si
 -	Le cas d'utilisation s'arrête
 	
 -------------------------------------------------------------------------------------------
 
-##Promotions
--	Ce cas d'utilisation décrit le processus par lequel l'utilisateur voit les promotions
+##Promotion
+-	Ce cas d'utilisation décrit le processus par lequel l'utilisateur peut consulter la promotion à laquelle il est attaché
 
 ###Acteurs
+-	Ancien
 
 ###Cas d'utilisation
+-	Promotions
+
+###Scénario
+-	Le cas d'utilisation démarre sur la page Promotion
+-	Le site affiche la promotion relative à l'utilisateur
+-	Le site affiche un menu différent afin de pouvoir changer avec la page "Promotions"
+-	L'utilisateur va selectionner une action
+-	Tant que l'utilisateur ne se déconnecte pas
+-	Si l'utilisateur ne change pas de page
+	-	L'utilisateur peut consulter les informations de la promotion à laquelle il est attaché
+-	Sinon si l'utilisateur clique sur "Promotions"
+	-	Aller sur **Promotions**
+-	Fin 
+-	Le cas d'utilisation s'arrête
+	
+-------------------------------------------------------------------------------------------
+
+##Toutes les promotions
+-	Ce cas d'utilisation décrit le processus par lequel l'utilisateur peut consulter les promotions existantes
+
+###Acteurs
+-	Ancien
+-	Professeur
+-	Administrateur
+
+###Cas d'utilisation
+-	Promotion
 
 ###Scénario
 -	Le cas d'utilisation démarre sur la page Promotions
--	Le site affiche la promotion relative à l'utilisateur
--	Le site affiche un menu légérement différent
--	L'utilisateur peut consulter les informations de la promotion à laquelle il est rattaché
+-	Le site affiche les promotions existantes
+-	Le site affiche un menu différent afin de pouvoir changer avec la page "Promotion" - Précondition : Acteur = Ancien
 -	L'utilisateur va selectionner une action
 -	Tant que l'utilisateur ne se déconnecte pas
--	
+-	Si l'utilisateur ne change pas de page
+	-	L'utilisateur peut cliquer sur une promotion afin de pouvoir consulter les informations de cette dernière
+-	Sinon si l'utilisateur clique sur "Promotion" - Précondition : Acteur = Ancien
+	-	Aller sur "Promotion"
+-	Fin si
+-	Le cas d'utilisation s'arrête
 
 -------------------------------------------------------------------------------------------
 
@@ -310,6 +346,23 @@
 -------------------------------------------------------------------------------------------
 
 ##Messages
+-	Ce cas d'utilisation décrit le processus par lequel un utilisateur peut consulter ou envoyer ses messages
+
+###Acteurs
+-	Administrateur
+-	Professeur
+-	Ancien
+
+###Cas d'utilisation
+-	
+###Scénario
+-	Le cas d'utilisation démarre sur la page Messages
+-	Le site va afficher les derniers messages de l'utilisateur
+-	L'utilisateur va selectionner une action
+-	Tant que l'utilisateur ne se déconnecte pas
+-	Si l'utilisateur clique sur "Envoyer un message"
+	-	Le site affiche une page de composition de message
+	-	L'utilisateur peut renseigner
 
 -------------------------------------------------------------------------------------------
 
