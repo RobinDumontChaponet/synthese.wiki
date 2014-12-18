@@ -395,31 +395,31 @@
 -	Si l'utilisateur clique sur un des champs suivants : "Prénom"
 	-	L'utilisateur peut saisir une valeur, ex : "Pierre"
 	-	L'utilisateur clique sur "Rechercher"
-	-	Le site recherche dans la base de donnée avec un LIKE en SQL, et affiche les anciens concernés
+	-	Le site recherche dans la base de données  avec un LIKE en SQL, et affiche les anciens concernés
 -	Si l'utilisateur clique sur un des champs suivants : "Nom"
 	-	L'utilisateur peut saisir une valeur, ex : "Laroche"
 	-	L'utilisateur clique sur "Rechercher"
-	-	Le site recherche dans la base de donnée avec un LIKE en SQL, et affiche les anciens concernés
+	-	Le site recherche dans la base de données , et affiche les anciens concernés
 -	Si l'utilisateur clique sur un des champs suivants : "Promotion"
 	-	L'utilisateur peut saisir une valeur, ex : "1985 - 1889"
 	-	L'utilisateur clique sur "Rechercher"
-	-	Le site recherche dans la base de donnée avec un LIKE en SQL, et affiche les anciens concernés
+	-	Le site recherche dans la base de données, et affiche les anciens concernés
 -	Si l'utilisateur clique sur un des champs suivants : "Spécialisation"
 	-	L'utilisateur peut saisir une valeur, ex : "BDD"
 	-	L'utilisateur clique sur "Rechercher"
-	-	Le site recherche dans la base de donnée avec un LIKE en SQL, et affiche les anciens concernés
+	-	Le site recherche dans la base de données, et affiche les anciens concernés
 -	Si l'utilisateur clique sur un des champs suivants : "Type de Spécialisation"
 	-	L'utilisateur peut saisir une valeur, ex : "Réseau" ou "Base de Données"
 	-	L'utilisateur clique sur "Rechercher"
-	-	Le site recherche dans la base de donnée avec un LIKE en SQL, et affiche les anciens concernés
+	-	Le site recherche dans la base de données, et affiche les anciens concernés
 -	Si l'utilisateur clique sur un des champs suivants : "Diplome post-DUT"
 	-	L'utilisateur peut saisir une valeur, ex : "Ingénieur informatique"
 	-	L'utilisateur clique sur "Rechercher"
-	-	Le site recherche dans la base de donnée avec un LIKE en SQL, et affiche les anciens concernés
+	-	Le site recherche dans la base de données, et affiche les anciens concernés
 -	Si l'utilisateur clique sur un des champs suivants : "Etablissement post-DUT"
 	-	L'utilisateur peut saisir une valeur, ex : "Telecom Nancy"
 	-	L'utilisateur clique sur "Rechercher"
-	-	Le site recherche dans la base de donnée avec un LIKE en SQL, et affiche les anciens concernés
+	-	Le site recherche dans la base de données, et affiche les anciens concernés
 -	Si l'utilisateur clique sur un des champs suivants : "Travail actuellement"
 	-	L'utilisateur peut cocher la case, ex : "[X]" ou "[ ]"
 	-	L'utilisateur clique sur "Rechercher"
