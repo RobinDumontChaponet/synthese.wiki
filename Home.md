@@ -32,23 +32,23 @@ Bienvenue dans le wiki !
 
 ####19/12/2014	-	12h
 
-Recherche : Admin et Prof peuvent envoyer des mails
-Il faut un choix nul pour les menus déroulant
-Pour créer les comptes des gens, rajouter l'id au milieu des lettre prénom et nom
+- Recherche : Admin et Prof peuvent envoyer des mails
+- Il faut un choix nul pour les menus déroulant
+- Pour créer les comptes des gens, rajouter l'id au milieu des lettre prénom et nom
 
-Analyse :
-Nom patronymique n'est pas modifiable, prénom non plus
-Nom d'usage peut être affiché tout le temps
-Il faut pouvoir modifier son nom marital
-Diplome ajout -> postDiplome
-Événement -> Ne peut pas être créer
-Les profs peuvent s'inscrire à un évent
-Ils peuvent créer ou modifier un évent
-Les anciens peuvent voir les inscrit à un évent
-Event -> Rajouter commentaire dans BDD
-Rechrche : Nom puis prénom
-Département : DUT Informatique
-Promos : Les licenses sont sur une année ... Mettre l'année obtention diplome quand on parle de l'année (Nous = 2015)
+#####Analyse :
+- Nom patronymique n'est pas modifiable, prénom non plus
+- Nom d'usage peut être affiché tout le temps
+- Il faut pouvoir modifier son nom marital
+- Diplome ajout -> postDiplome
+- Événement -> Ne peut pas être créer
+- Les profs peuvent s'inscrire à un évent
+- Ils peuvent créer ou modifier un évent
+- Les anciens peuvent voir les inscrit à un évent
+- Event -> Rajouter commentaire dans BDD
+- Rechrche : Nom puis prénom
+- Département : DUT Informatique
+- Promos : Les licenses sont sur une année ... Mettre l'année obtention diplome quand on parle de l'année (Nous = 2015)
 
 
 ####05/12/2014	-	14h45
