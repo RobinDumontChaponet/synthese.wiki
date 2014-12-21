@@ -64,7 +64,7 @@
 -	Modification
 -	Suppression
 -	Ajouter Entreprise
--	Ajouter Diplome
+-	Ajouter Diplôme postDUT
 
 ###Scénario :
 -	Le cas d'utilisation démarre sur la page Profil
@@ -72,8 +72,8 @@
 -	L'utilisateur peut consulter ses informations
 -	L'utilisateur va selectionner une action
 -	Tant que l'utilisateur ne se déconnecte pas
--	Si l'utilisateur clique sur son "Nom"
-	-	L'utilisateur peut modifier son "Nom"
+-	Si l'utilisateur clique sur son "Nom d'usage/marital"
+	-	L'utilisateur peut modifier son "Nom d'usage/marital"
 	-	L'utilisateur entre une valeur
 	-	L'utilisateur clique sur "Enregistrer les modifications"
 	-	Utilisation de **modification**
@@ -87,21 +87,21 @@
 	-	L'utilisateur entre une valeur
 	-	L'utilisateur clique sur "Enregistrer les modifications"
 	-	Utilisation de **modification**
--	Sinon si l'utilisateur clique sur une information de son ou ses "Diplôme(s)"
-	-	L'utilisateur peut modifier les informations de son "Diplôme"
+-	Sinon si l'utilisateur clique sur une information de son ou ses "Diplôme(s) postDUT"
+	-	L'utilisateur peut modifier les informations de son "Diplôme postDUT"
 	-	L'utilisateur entre la ou les valeur(s)
 	-	L'utilisateur clique sur "Enregistrer les modifications"
 	-	Utilisation de **modification**
--	Sinon si l'utilisateur clique sur l'ajout d'un "Diplômes"
-	-	Le site affiche une nouvelle ligne de Diplome
-	-	Si le diplome existe déjà dans la liste
-		-	L'utilisateur selectionne le diplome recherché
+-	Sinon si l'utilisateur clique sur l'ajout d'un "Diplôme postDUT"
+	-	Le site affiche une nouvelle ligne de Diplôme postDUT
+	-	Si le diplôme postDUT existe déjà dans la liste
+		-	L'utilisateur selectionne le diplôme postDUT recherché
 		-	L'utilisateur clique sur "Enregistrer les modifications"
 		-	Utilisation de **ajout**
 	-	Sinon
-		-	L'utilisateur peut ajouter un nouveau diplome
-		-	Aller vers **Ajouter Diplome**
--	Sinon si l'utilisateur clique sur la suppression d'un "Diplôme"
+		-	L'utilisateur peut ajouter un nouveau diplôme postDUT
+		-	Aller vers **Ajouter Diplôme postDUT**
+-	Sinon si l'utilisateur clique sur la suppression d'un "Diplôme postDUT"
 	-	Le site affiche une confirmation
 	-	L'utilisateur confirme ou refuse
 	-	Si l'utilisateur confirme la suppression
@@ -149,7 +149,7 @@
 
 ###Scénario
 -	Le cas d'utilisation démarre lorsque il y appel de **ajout**
--	Le site enregistre la ou les valeur(s) demandées (image de profil, diplome, entreprise, etc.)
+-	Le site enregistre la ou les valeur(s) demandées (image de profil, diplôme, entreprise, etc.)
 -	Le cas d'utilisation s'arrête
 
 -------------------------------------------------------------------------------------------
@@ -203,8 +203,8 @@
 
 -------------------------------------------------------------------------------------------
 
-##Ajouter Diplome 
--	Ce cas d'utilisation décrit le processus par lequel le site ajoute un diplome dans la base de données
+##Ajouter Diplôme postDUT
+-	Ce cas d'utilisation décrit le processus par lequel le site ajoute un diplôme dans la base de données
 
 ###Acteurs :
 -	Administrateur
@@ -215,11 +215,11 @@
 -	Ajout
 
 ###Scénario
--	Le cas d'utilisation démarre lorsque l'utilisateur est envoyer sur la page d'ajout d'un Diplome
--	L'utilisateur complète les informations relative à son Diplome (domaine, libelle)
+-	Le cas d'utilisation démarre lorsque l'utilisateur est envoyer sur la page d'ajout d'un Diplôme postDUT
+-	L'utilisateur complète les informations relative à son Diplôme postDUT (domaine, libelle)
 -	Le site vérifie les valeur
 -	Si les valeurs sont correctes
-	-	Le site enregistre une nouveau Diplome dans la base de données
+	-	Le site enregistre une nouveau Diplôme postDUT dans la base de données
 	-	Utilisation de **ajout**
 -	Sinon
 	-	Le site affiche une erreur sur la page où il est appelé
@@ -367,6 +367,8 @@
 -	Le cas d'utilisation démarre lors de l'appel de **Evénement - Voir**
 -	Le site affiche les détails de l'événements
 -	L'utilisateur peut consulter les informations
+-	L'utilisateur voit un résumé de l'événement si il est disponible
+-	L'utilisateur voit la liste des personnes inscrites
 -	Si l'utilisateur clique sur "Se désinscrire" - Précondition : Acteur = Ancien et et Date de l'événement> la date actuelle
 	-	Utilisation de **Evénement - Se désinscrire**
 -	Sinon si l'utilisateur clique sur "S'inscrire" - Précondition : Acteur = Ancien et et Date de l'événement > la date actuelle
@@ -392,14 +394,14 @@
 -	Si l'utilisateur clique sur "Rechercher" sans que le ou les champs soient remplis
 	-	Le site affiche un message d'erreur : "Aucuns champ(s) n'a été renseigné"
 	-	L'utilisateur peut recommencer une recherche
--	Si l'utilisateur clique sur un des champs suivants : "Prénom"
-	-	L'utilisateur peut saisir une valeur, ex : "Pierre"
-	-	L'utilisateur clique sur "Rechercher"
-	-	Le site recherche dans la base de données  avec un LIKE en SQL, et affiche les anciens concernés
 -	Si l'utilisateur clique sur un des champs suivants : "Nom"
 	-	L'utilisateur peut saisir une valeur, ex : "Laroche"
 	-	L'utilisateur clique sur "Rechercher"
 	-	Le site recherche dans la base de données , et affiche les anciens concernés
+-	Si l'utilisateur clique sur un des champs suivants : "Prénom"
+	-	L'utilisateur peut saisir une valeur, ex : "Pierre"
+	-	L'utilisateur clique sur "Rechercher"
+	-	Le site recherche dans la base de données  avec un LIKE en SQL, et affiche les anciens concernés
 -	Si l'utilisateur clique sur un des champs suivants : "Promotion"
 	-	L'utilisateur peut saisir une valeur, ex : "1985 - 1889"
 	-	L'utilisateur clique sur "Rechercher"
@@ -412,14 +414,17 @@
 	-	L'utilisateur peut saisir une valeur, ex : "Réseau" ou "Base de Données"
 	-	L'utilisateur clique sur "Rechercher"
 	-	Le site recherche dans la base de données, et affiche les anciens concernés
--	Si l'utilisateur clique sur un des champs suivants : "Diplome post-DUT"
+-	Si l'utilisateur clique sur un des champs suivants : "Diplôme post-DUT"
 	-	L'utilisateur peut saisir une valeur, ex : "Ingénieur informatique"
 	-	L'utilisateur clique sur "Rechercher"
 	-	Le site recherche dans la base de données, et affiche les anciens concernés
 -	Si l'utilisateur clique sur un des champs suivants : "Etablissement post-DUT"
 	-	L'utilisateur peut saisir une valeur, ex : "Telecom Nancy"
 	-	L'utilisateur clique sur "Rechercher"
-	-	Le site recherche dans la base de données, et affiche les anciens concernés
+-	Si l'utilisateur clique sur un des champs suivants : "Département"
+	-	L'utilisateur peut saisir une valeur, ex : "DUT Informatique"
+	-	L'utilisateur clique sur "Rechercher"
+	-	Le site recherche dans la base de données , et affiche les anciens concernés
 -	Si l'utilisateur clique sur un des champs suivants : "Travail actuellement"
 	-	L'utilisateur peut cocher la case, ex : "[X]" ou "[ ]"
 	-	L'utilisateur clique sur "Rechercher"
