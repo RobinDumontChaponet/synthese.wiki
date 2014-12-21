@@ -37,17 +37,17 @@ Bienvenue dans le wiki !
 - Pour créer les comptes des gens, rajouter l'id au milieu des lettre prénom et nom
 
 #####Analyse :
-- Nom patronymique n'est pas modifiable, prénom non plus
-- Nom d'usage peut être affiché tout le temps
-- Il faut pouvoir modifier son nom marital
-- Diplome ajout -> postDiplome
+- Nom patronymique n'est pas modifiable, prénom non plus FAIT
+- Nom d'usage peut être affiché tout le temps FAIT
+- Il faut pouvoir modifier son nom marital FAIT
+- Diplome ajout -> postDiplome FAIT
 - Événement -> Ne peut pas être créer
-- Les profs peuvent s'inscrire à un évent
+- Les profs peuvent s'inscrire à un évent FAIT
 - Ils peuvent créer ou modifier un évent
-- Les anciens peuvent voir les inscrit à un évent
-- Event -> Rajouter commentaire dans BDD
-- Rechrche : Nom puis prénom
-- Département : DUT Informatique
+- Les anciens peuvent voir les inscrit à un évent FAIT
+- Event -> Rajouter commentaire dans BDD FAIT
+- Rechrche : Nom puis prénom FAIT
+- Département : DUT Informatique FAIT
 - Promos : Les licenses sont sur une année ... Mettre l'année obtention diplome quand on parle de l'année (Nous = 2015)
 
 
