@@ -534,5 +534,17 @@
 	-	L'utilisateur clique sur "Enregistrer les modifications"
 	-	Utilisation de **Modification**
 	-	Le site enverra désormais une newsletter
+-	Sinon si l'utilisateur clique sur son "Nom de compte"
+	-	L'utilisateur peut modifier son "Nom de compte"
+	-	L'utilisateur entre une valeur
+	-	L'utilisateur clique sur "Enregistrer les modifications"
+	-	Utilisation de **Modification**
+-	Sinon si l'utilisateur clique sur son "Mot de passe"
+	-	L'utilisateur peut modifier son "Mot de passe"
+	-	L'utilisateur entre une valeur
+	-	Le site demande une deuxième fois le mot de passe
+	-	Si le premier mot de passe équivaut au second mot de passe écrit par l'utilisateur
+		-	L'utilisateur peut cliquer sur "Enregistrer les modifications"
+		-	Utilisation de **Modification**
 -	Fin Si
 -	Fin du cas d'utilisation
