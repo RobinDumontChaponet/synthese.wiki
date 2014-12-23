@@ -135,10 +135,6 @@
 	-	L'utilisateur selectionne une image sur son ordinateur
 	-	Si l'image est conforme
 		-	Utilisation de **ajout**
--	Sinon si l'utilisateur coche "Recevoir la newsletter"
-	-	L'utilisateur clique sur "Enregistrer les modifications"
-	-	Utilisation de **modification**
-	-	Le site enverra désormais une newsletter
 -	Fin si
 -	Le cas d'utilisation s'arrête
 
@@ -516,3 +512,27 @@
 -	Le cas d'utilisation s'arrête
 
 -------------------------------------------------------------------------------------------
+
+##Paramètres
+-	Ce cas d'utilisation décrit le processus par lequel un utilisateur peut accéder aux paramètres de son compte
+
+###Acteurs
+-	Administrateur
+-	Professeur
+-	Ancien
+
+###Cas d'utilisations :
+-	Modification
+
+###Scénario :
+-	Le cas d'utilisation démarre sur la page Paramètres
+-	Le site va afficher les paramètres relatifs à la personne connecté (nom de compte, mdp, newsletter)
+-	L'utilisateur peut consulter ses informations
+-	L'utilisateur va selectionner une action
+-	Tant que l'utilisateur ne se déconnecte pas
+-	Si l'utilisateur coche "Recevoir la newsletter"
+	-	L'utilisateur clique sur "Enregistrer les modifications"
+	-	Utilisation de **Modification**
+	-	Le site enverra désormais une newsletter
+-	Fin Si
+-	Fin du cas d'utilisation
