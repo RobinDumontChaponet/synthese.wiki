@@ -30,6 +30,8 @@ Bienvenue dans le wiki !
 
 ##Compte rendu des rendez-vous professionnels
 
+####13/01/2015	-	10h
+
 ####09/01/2015	-	10h
 - **IMPERATIF : FAIRE LE CSV ET RECHERCHE**
 - Un prof et un admin peuvent ajouter des personnes dans un évent
