@@ -30,6 +30,36 @@ Bienvenue dans le wiki !
 
 ##Compte rendu des rendez-vous professionnels
 
+####09/01/2015	-	10h
+- **IMPERATIF : FAIRE LE CSV ET RECHERCHE**
+- Un prof et un admin peuvent ajouter des personnes dans un évent
+- Il faudrait mieux voir Inscrits/Passés/Autres dans Evenements
+- Il faut renommer Autres en Non inscrit
+- Recherche : La plage de date : On peut faire 2015-2014 or c'est impossible
+- Spécialisation : C'est un SELECT qu'il faut faire, afin de selectionner une des spécialités dans la DB
+- CSS : Recherche pas si grande (taille)
+- Diplôme (l'histoire des sigles)
+- Profil : Diplômes, faire deux sections, une pour le diplôme et une pour le diplôme poste
+- Diplôme : Editer le diplôme lui même (note + date)
+- Entreprise : Faire l'ajout
+- General : Changer les dates en format français (Probablement ex : 4 Janvier 2014)
+- Diplôme : Faire un test sur le résultat si > 0 idem pour les dates
+- Entreprise : Test date, enlever les débugs
+- General : Mettre des retours sur les pages, afin d'aller sur celle précédente
+- Profil : Regrouper par ligne les différents diplôme etc., ils sont trop gros
+- Profil : Ajouter un diplôme doit être directement dans le profil, il reste également dans "Editer"
+- Groupe : Afficher le nom du groupe sur la page du groupe
+- General : Ajouter une liste des utilisateurs pour l'admin
+- General : L'admin peut modifier le mot de passe des gens
+- Profil : Le bouton éditer ne s'affiche parfois pas même si c'est la personne connecté (faire Promos -> Choisir son propre nom avec l'utilisateur connecté, observer le manque de "Editer")
+- Promotions : Afficher le nombre de personnes dans une promotion
+- Profil : Ajouter les spécialisation d'une personne
+- Robin : créer groupe ne taigger pas le menu (What ?)
+- Admin + Prof + Personne connecté voit les parents de la personne
+- Profil : Mettre une liste des pays au lieu d'un text
+- Profil et General : Message d'erreur en rouge
+- Entreprise : Ajouter le code APE de l'entreprise
+
 ####19/12/2014	-	12h
 
 - Recherche : Admin et Prof peuvent envoyer des mails
