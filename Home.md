@@ -60,7 +60,8 @@ Bienvenue dans le wiki !
 - Admin + Prof + Personne connecté voit les parents de la personne
 - Profil : Mettre une liste des pays au lieu d'un text
 - Profil et General : Message d'erreur en rouge
-- Entreprise : Ajouter le code APE de l'entreprise
+- Entreprise : Ajouter le code APE de l'entreprise OK
+-            : Modifier les ents et le code ape (en cours)
 
 ####19/12/2014	-	12h
 
