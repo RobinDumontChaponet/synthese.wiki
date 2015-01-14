@@ -36,12 +36,12 @@ Bienvenue dans le wiki !
 - **IMPERATIF : FAIRE LE CSV ET RECHERCHE**
 - Un prof et un admin peuvent ajouter des personnes dans un évent
 - Il faudrait mieux voir Inscrits/Passés/Autres dans Evenements
-- Il faut renommer Autres en Non inscrit
+- Il faut renommer Autres en Non inscrit (FAIT)
 - Recherche : La plage de date : On peut faire 2015-2014 or c'est impossible
 - Spécialisation : C'est un SELECT qu'il faut faire, afin de selectionner une des spécialités dans la DB
 - CSS : Recherche pas si grande (taille)
 - Diplôme (l'histoire des sigles)
-- Profil : Diplômes, faire deux sections, une pour le diplôme et une pour le diplôme poste
+- Profil : Diplômes, faire deux sections, une pour le diplôme et une pour le diplôme post (fait)
 - Diplôme : Editer le diplôme lui même (note + date)
 - Entreprise : Faire l'ajout
 - General : Changer les dates en format français (Probablement ex : 4 Janvier 2014)
