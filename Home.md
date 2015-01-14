@@ -54,7 +54,7 @@ Bienvenue dans le wiki !
 - General : Ajouter une liste des utilisateurs pour l'admin
 - General : L'admin peut modifier le mot de passe des gens
 - Profil : Le bouton éditer ne s'affiche parfois pas même si c'est la personne connecté (faire Promos -> Choisir son propre nom avec l'utilisateur connecté, observer le manque de "Editer")
-- Promotions : Afficher le nombre de personnes dans une promotion
+- Promotions : Afficher le nombre de personnes dans une promotion OK
 - Profil : Ajouter les spécialisation d'une personne
 - Robin : créer groupe ne taigger pas le menu (What ?)
 - Admin + Prof + Personne connecté voit les parents de la personne (en cours)
