@@ -85,7 +85,9 @@ L'importation du CSV est disponible en tant qu'administrateur dans la page des p
 N'importe quel utilisateur du site peux rechercher une personne, voir la liste des promotions et la liste des anciens. On peut visualiser les informations d'un ancien par la page profil. Seuls les administrateurs et l'ancien concerné peuvent modifier les information d'un ancien.
 
 # Les événements
-Les événements sont totalement fonctionnels.
+Les principales fonctionnalités des événements sont gérées:
+* Les administrateurs ou les professeurs peuvent créer des événements en fonction d'une catégorie et d'une date. Ils peuvent placer une description à cet événement.
+* Tout le monde peut s'inscrire à un événement.
 
 # Le réseau social
 ## But: 
