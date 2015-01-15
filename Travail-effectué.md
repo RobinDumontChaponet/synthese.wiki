@@ -62,14 +62,33 @@ Toujours dans un soucis d'harmonisation, toutes les classes DAO respectent des r
 * Toutes les méthodes gèrent les exceptions
 
 ## Connexion au SGBD
-La connexion au SQGB se fait grâce à la librairie PDO de Php. Chaque méthode de DAO
+La connexion au SQGB se fait grâce à la librairie PDO de Php. Chaque méthode de DAO demande une instance de PDO. A chaque appel, on ne rouvre pas une connexion au SGBD. L'instance de Pdo est stockée dans un objet SPDO qui suit le principe su singleton qui a été définit plus haut.
 
 # Recherche
+La recherche est divisée en deux parties. Il y a tout d'abord le formulaire dans lequel on rempli les critères de recherche. Ces critères sont les suivants:
+* nom, prenom
+* plage de promotion disponible dans un menu déroulant
+* spécialisation de l'ancien
+* le Diplôme obtenu par l'étudiant à l'IUT dans le département
+* le type de spécialisation
+* le diplôme effectué après l'IUT ainsi que l'établissement
+* si l'ancien travail ou pas
+
+La seconde partie est constitué dans tableau contenant la liste des anciens trouvés suivant ses critères. Tous les résultats ne sont pas affichés sur la même page, il peut y en avoir plusieurs. On peut sélectionner les étudiants et leur envoyer un mail. Le mail ne peut être envoyé que depuis un administrateur ou un professeur.
 
 # Importation du csv
 
+L'importation du CSV est disponible en tant qu'administrateur dans la page des promotions. Elle fonctionne comme elle a été définie dans l'analyse fonctionnelle.
+
 # Vue des anciens, des promotions
 
+N'importe quel utilisateur du site peux rechercher une personne, voir la liste des promotions et la liste des anciens. On peut visualiser les informations d'un ancien par la page profil. Seuls les administrateurs et l'ancien concerné peuvent modifier les information d'un ancien.
+
 # Les événements
+Les événements sont totalement fonctionnels.
 
 # Le réseau social
+## But: 
+le réseau social doit permettre de mettre en relation des personnes dans des groupes. Il doit y a voir un groupe général, un groupe pour chaque promotion et différents groupes crées par les anciens ou les professeurs.
+## Etat actuel: 
+Actuellement, cette fonctionnalité n'est pas opérationnelle. Il est bien possible de créer des groupes, de poster dans le groupe, de commenter un post, de tout modifier mais il n'est pas encore possible de pouvoir ajouter des utilisateurs à un groupe. Cet ajout devrait ce faire en sélectionnant des étudiants dans la recherche.
