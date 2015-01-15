@@ -48,7 +48,7 @@ Bienvenue dans le wiki !
 - Diplôme : Faire un test sur le résultat si > 0 idem pour les dates
 - Entreprise : Test date, enlever les débugs
 - General : Mettre des retours sur les pages, afin d'aller sur celle précédente
-- Profil : Regrouper par ligne les différents diplôme etc., ils sont trop gros
+- Profil : Regrouper par ligne les différents diplôme etc., ils sont trop gros OK pour la vue général mais pas l'edit
 - Profil : Ajouter un diplôme doit être directement dans le profil, il reste également dans "Editer"
 - Groupe : Afficher le nom du groupe sur la page du groupe
 - General : Ajouter une liste des utilisateurs pour l'admin
