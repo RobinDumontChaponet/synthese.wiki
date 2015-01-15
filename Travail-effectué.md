@@ -5,9 +5,10 @@ La charte graphique du site a été établie. Elle nous permet d'instaurer quelq
 
 ### Le menu
 Un menu a été placé sous forme d'une colonne bleu verticale placée sur le bord gauche du navigateur.Dans ce menu, il y a deux sous menus:
-*un en haut de la page:
+*un en haut de la page: Il regroupes les liens essentiels à l'utilisation du site. Il peut être composé de liens ou de groupes de liens. Le groupe de liens ne sera représenté que par un seul qui, au clic, actionnera une animation: le groupe de liens glisse de la droite vers la gauche pour prendre la place du menu. Une icone en forme de triangle permet d'identifier le lien correspondant à la page active.
 
-*un en bas de la page:
+*un en bas de la page: Dans ce menu, on retrouve des liens de paramètres. On y retrouve la déconnexion, la gestion de son compte dans laquelle on peut modifier son mot de passe ainsi qu'un bouton d'aide. Au clic du bouton aide, l'utilisateur voit des informations complémentaires s'afficher à différents endroits de la page afin qu'il puisse se retrouver plus facilement sur le site.
+
 
 # Base de données
 ## Implémentation de la base de données
