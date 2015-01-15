@@ -57,7 +57,7 @@ Bienvenue dans le wiki !
 - Promotions : Afficher le nombre de personnes dans une promotion OK
 - Profil : Ajouter les spécialisation d'une personne
 - Robin : créer groupe ne taigger pas le menu (What ?)
-- Admin + Prof + Personne connecté voit les parents de la personne (en cours)
+- Admin + Prof + Personne connecté voit les parents de la personne + modif des parents OK
 - Profil : Mettre une liste des pays au lieu d'un text OK
 - Profil et General : Message d'erreur en rouge
 - Entreprise : Ajouter le code APE de l'entreprise OK
