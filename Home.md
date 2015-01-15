@@ -51,8 +51,8 @@ Bienvenue dans le wiki !
 - Profil : Regrouper par ligne les différents diplôme etc., ils sont trop gros OK pour la vue général mais pas l'edit
 - Profil : Ajouter un diplôme doit être directement dans le profil, il reste également dans "Editer"
 - Groupe : Afficher le nom du groupe sur la page du groupe
-- General : Ajouter une liste des utilisateurs pour l'admin
-- General : L'admin peut modifier le mot de passe des gens
+- General : Ajouter une liste des utilisateurs pour l'admin (en cours)
+- General : L'admin peut modifier le mot de passe des gens (en cours)
 - Profil : Le bouton éditer ne s'affiche parfois pas même si c'est la personne connecté (faire Promos -> Choisir son propre nom avec l'utilisateur connecté, observer le manque de "Editer")
 - Promotions : Afficher le nombre de personnes dans une promotion OK
 - Profil : Ajouter les spécialisation d'une personne
