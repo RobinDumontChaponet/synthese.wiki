@@ -65,6 +65,7 @@
 -	Suppression
 -	Ajouter Entreprise
 -	Ajouter Diplôme postDUT
+-	Ajouter Spécialisation
 
 ###Scénario :
 -	Le cas d'utilisation démarre sur la page Profil
@@ -77,8 +78,18 @@
 	-	L'utilisateur entre une valeur
 	-	L'utilisateur clique sur "Enregistrer les modifications"
 	-	Utilisation de **modification**
+-	Si l'utilisateur clique sur sa "Date de naissance"
+	-	L'utilisateur peut modifier sa "Date de naissance"
+	-	L'utilisateur entre une valeur
+	-	L'utilisateur clique sur "Enregistrer les modifications"
+	-	Utilisation de **modification**
 -	Sinon si l'utilisateur clique sur son "Adresse"
 	-	L'utilisateur peut modifier son "Adresse"
+	-	L'utilisateur entre une valeur
+	-	L'utilisateur clique sur "Enregistrer les modifications"
+	-	Utilisation de **modification**
+-	Sinon si l'utilisateur clique sur son "Pays"
+	-	L'utilisateur peut modifier son "Pasy"
 	-	L'utilisateur entre une valeur
 	-	L'utilisateur clique sur "Enregistrer les modifications"
 	-	Utilisation de **modification**
@@ -121,6 +132,25 @@
 		-	L'utilisateur peut ajouter une nouvelle Entreprise
 		-	Aller vers la page **Ajouter Entreprise**
 -	Sinon si l'utilisateur clique sur la suppression d'une "Entreprise"
+	-	Le site affiche une confirmation
+	-	L'utilisateur confirme ou refuse
+	-	Si l'utilisateur confirme la suppression
+		-	Utilisation de **suppression**
+-	Sinon si l'utilisateur clique sur une information de sa ou ses "Spécialisation(s)"
+	-	L'utilisateur peut modifier les informations de sa "Spécialisation"
+	-	L'utilisateur entre la ou les valeur(s)
+	-	L'utilisateur clique sur "Enregistrer les modifications"
+	-	Utilisation de **modification**
+-	Sinon si l'utilisateur clique sur l'ajout d'une "Spécialisation"
+	-	Le site affiche une nouvelle ligne de Spécialisation
+	-	Si la spécialisation existe déjà dans la liste
+		-	L'utilisateur selectionne la spécialisation recherché
+		-	L'utilisateur clique sur "Enregistrer les modifications"
+		-	Utilisation de **ajout**
+	-	Sinon
+		-	L'utilisateur peut ajouter une nouvelle Spécialisation
+		-	Aller vers la page **Ajouter Spécialisation**
+-	Sinon si l'utilisateur clique sur la suppression d'une "Spécialisation"
 	-	Le site affiche une confirmation
 	-	L'utilisateur confirme ou refuse
 	-	Si l'utilisateur confirme la suppression
@@ -224,6 +254,31 @@
 	
 -------------------------------------------------------------------------------------------
 
+##Ajouter Spécialisation
+-	Ce cas d'utilisation décrit le processus par lequel le site ajoute une spécialisation dans la base de données
+
+###Acteurs :
+-	Administrateur
+-	Professeur
+-	Ancien
+
+###Cas d'utilisations :
+-	Ajout
+
+###Scénario
+-	Le cas d'utilisation démarre lorsque l'utilisateur est envoyer sur la page d'ajout d'une Spécialisation
+-	L'utilisateur complète les informations relative à sa Spécialisation (nom)
+-	Le site vérifie les valeur(s)
+-	Si les valeurs sont correctes
+	-	Le site enregistre une nouvelle spécialisation dans la base de données
+	-	Utilisation de **ajout**
+-	Sinon
+	-	Le site affiche une erreur sur la page où il est appelé
+-	Fin si
+-	Le cas d'utilisation s'arrête
+
+-------------------------------------------------------------------------------------------
+
 ##Promotion
 -	Ce cas d'utilisation décrit le processus par lequel l'utilisateur peut consulter la promotion à laquelle il est attaché
 
@@ -286,6 +341,7 @@
 -	Evénement - Se désinscrire
 -	Evénement - Voir
 -	Evénement - s'inscrire
+-	Evénement - Ajouter
 
 ###Scénario
 -	Le cas d'utilisation démarre sur la page Evénement
@@ -310,6 +366,9 @@
 	-	Si l'utilisateur clique sur un événement
 		-	Utilisation **Evénement - Voir**
 	-	Fin si
+-	L'utilisateur peut ajouter un événement - Précondition : Acteur = Professeur ou Administrateur
+	-	Utilisation **Evénement - Ajouter**
+
 -	Fin du cas d'utilisation
 
 -------------------------------------------------------------------------------------------	
@@ -374,6 +433,24 @@
 
 -------------------------------------------------------------------------------------------
 
+##Evénement - Ajouter
+
+###Acteurs
+-	Ancien
+
+###Cas d'utilisation
+-	Événements
+
+###Scénario
+-	Le cas d'utilisation démarre lors de l'appel de **Evénement - Ajouter**
+-	Le site affiche un formulaire pour ajouter un événement
+-	Le site vérifie les informations
+-	Le site inscrit les utilisateurs ayant des préférences pour l'événement et envoie une notification
+-	Le site renvoie sur la page des événements
+-	Le cas d'utilisation s'arrête
+
+-------------------------------------------------------------------------------------------	
+
 ##Recherche d'un ancien
 -	Ce cas d'utilisation décrit le processus par lequel l'utilisateur peut effectuer une recherche d'un ancien
 
@@ -397,19 +474,19 @@
 	-	L'utilisateur peut saisir une valeur, ex : "1985 - 1889"
 	-	Le site recherche dans la base de données, et affiche les anciens concernés
 -	Si l'utilisateur clique sur un des champs suivants : "Spécialisation"
-	-	L'utilisateur peut saisir une valeur, ex : "BDD"
+	-	L'utilisateur peut saisir une valeur, ex : "BDD" par le biais d'une liste déroulante
 	-	Le site recherche dans la base de données, et affiche les anciens concernés
 -	Si l'utilisateur clique sur un des champs suivants : "Type de Spécialisation"
-	-	L'utilisateur peut saisir une valeur, ex : "Réseau" ou "Base de Données"
+	-	L'utilisateur peut saisir une valeur, ex : "Réseau" ou "Base de Données" par le biais d'une liste déroulante
 	-	Le site recherche dans la base de données, et affiche les anciens concernés
 -	Si l'utilisateur clique sur un des champs suivants : "Diplôme post-DUT"
-	-	L'utilisateur peut saisir une valeur, ex : "Ingénieur informatique"
+	-	L'utilisateur peut saisir une valeur, ex : "Ingénieur informatique" par le biais d'une liste déroulante
 	-	Le site recherche dans la base de données, et affiche les anciens concernés
 -	Si l'utilisateur clique sur un des champs suivants : "Etablissement post-DUT"
-	-	L'utilisateur peut saisir une valeur, ex : "Telecom Nancy"
+	-	L'utilisateur peut saisir une valeur, ex : "Telecom Nancy" par le biais d'une liste déroulante
 	-	Le site recherche dans la base de données, et affiche les anciens concernés
 -	Si l'utilisateur clique sur un des champs suivants : "Département"
-	-	L'utilisateur peut saisir une valeur, ex : "DUT Informatique"
+	-	L'utilisateur peut saisir une valeur, ex : "DUT Informatique" par le biais d'une liste déroulante
 	-	Le site recherche dans la base de données , et affiche les anciens concernés
 -	Si l'utilisateur clique sur un des champs suivants : "Travail actuellement"
 	-	L'utilisateur peut cocher la case, ex : "[X]" ou "[ ]"
