@@ -43,7 +43,7 @@ Bienvenue dans le wiki !
 - Promotions : Mettre le NOM avant et en maj
 - Promotions : Dans l'affichage de grosses liste, mettre les infos de la recherche (Diplomes, Travail, spé, etc.)
 - Eventuellement (mais bon faudrait) rajouter un bool dans ancien et faire en sorte de ne pas afficher ses infos aux personnes autre que l'admin
-- L'admin est total
+- L'admin est absolu
 
 ####09/01/2015	-	10h
 - **IMPERATIF : FAIRE LE CSV ET RECHERCHE**
