@@ -30,7 +30,20 @@ Bienvenue dans le wiki !
 
 ##Compte rendu des rendez-vous professionnels
 
-####13/01/2015	-	10h
+####27/02/2015	-	12h
+- Finir l'importation CSV avec toutes les données
+- Mettre une image qui n'est pas une image -> ça plante (profils) EN COURS - Robin
+- Tester sur FRANCE et Lux le code postal -> si il est renseigné on fait un test, sinon rien
+- Mettre le pays de base sur FRANCE
+- Laisser les infos quand il y a une erreur EN COURS - Victor
+- Mettre des options blanches et pas sélectionner quelque chose de base
+- On revient pas sur les bonnes pages avec les retours (ex quand on crée une entreprise depuis entreprise select, on revient sur entreprises et pas entreprise-selectionner)
+- Les dates ne sont pas toutes testés ? EN COURS - Victor
+- Création de comptes : NDC à mettre en miniscule et enlever les accents
+- Promotions : Mettre le NOM avant et en maj
+- Promotions : Dans l'affichage de grosses liste, mettre les infos de la recherche (Diplomes, Travail, spé, etc.)
+- Eventuellement (mais bon faudrait) rajouter un bool dans ancien et faire en sorte de ne pas afficher ses infos aux personnes autre que l'admin
+- L'admin est total
 
 ####09/01/2015	-	10h
 - **IMPERATIF : FAIRE LE CSV ET RECHERCHE**
