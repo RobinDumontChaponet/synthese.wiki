@@ -35,7 +35,7 @@ Bienvenue dans le wiki !
 - Mettre une image qui n'est pas une image -> ça plante (profils) EN COURS - Robin
 - Tester sur FRANCE et Lux le code postal -> si il est renseigné on fait un test, sinon rien
 - Mettre le pays de base sur FRANCE
-- Laisser les infos quand il y a une erreur EN COURS - Victor
+- Laisser les infos quand il y a une erreur EN COURS - Victor ('.(($_POST['country'] == $pays)?'selected':'').' pour les options)
 - Mettre des options blanches et pas sélectionner quelque chose de base
 - On revient pas sur les bonnes pages avec les retours (ex quand on crée une entreprise depuis entreprise select, on revient sur entreprises et pas entreprise-selectionner)
 - Les dates ne sont pas toutes testés ? EN COURS - Victor
