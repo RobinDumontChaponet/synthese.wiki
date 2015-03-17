@@ -32,7 +32,7 @@ Bienvenue dans le wiki !
 
 
 ####16/03/2015	-	9h
-- entreprise-select -> laisser les infos et date erreurs
+- entreprise-select -> laisser les infos et date erreurs FAIT (il reste à voir si il existe déjà sur les dates)
 - Ne pas autoriser le travail à deux endroits
 - Idem pour les diplômes
 - DiplomeDUT -> Incohérence des données
@@ -42,7 +42,7 @@ Bienvenue dans le wiki !
 - Gestion parents ...
 - Partie aide pour les utilisateurs
 - Recherche - > Un select ALL et select sur multiples pages (faire un tableau qui contient les ID ?)
-- Departements IUT -> Faire la page !
+- Departements IUT -> Faire la page ! (En cours)
 - Entreprise-modifer à faire
 - entreprise -> on peut mettre une date inférieure
 
