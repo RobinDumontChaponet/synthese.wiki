@@ -30,6 +30,24 @@ Bienvenue dans le wiki !
 
 ##Compte rendu des rendez-vous professionnels
 
+
+####16/03/2015	-	9h
+- entreprise-select -> laisser les infos et date erreurs
+- Ne pas autoriser le travail à deux endroits
+- Idem pour les diplômes
+- DiplomeDUT -> Incohérence des données
+- Promotions par liste
+- Import -> regarder les potentiels incompatibilités pour CSV (il n'y a pas de message d'erreur)
+- Ajout ancien dans un event par un admin
+- Gestion parents ...
+- Partie aide pour les utilisateurs
+- Recherche - > Un select ALL et select sur multiples pages (faire un tableau qui contient les ID ?)
+- Departements IUT -> Faire la page !
+- Entreprise-modifer à faire
+- entreprise -> on peut mettre une date inférieure
+
+Redonner une liste des choses non faites ou en cours pour le mercredi 18/03/2015
+
 ####27/02/2015	-	12h
 - Finir l'importation CSV avec toutes les données
 - Mettre une image qui n'est pas une image -> ça plante (profils) EN COURS - Robin
