@@ -30,6 +30,11 @@ Bienvenue dans le wiki !
 
 ##Compte rendu des rendez-vous professionnels
 
+####19/03/2015 - Une certaine heure
+
+- Importation CSV - URGENT ET IMPORTANT - PRIORITEE
+- Ne pas oublier : 20 Juin 2015 -> les 30 ans de l'IUT, faire une petite présentation
+
 
 ####16/03/2015	-	9h
 - entreprise-select -> laisser les infos et date erreurs FAIT (il reste à voir si il existe déjà sur les dates)
