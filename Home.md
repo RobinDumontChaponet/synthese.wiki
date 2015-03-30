@@ -39,9 +39,7 @@ Bienvenue dans le wiki !
 - Spé ne marche pas
 - Etablissement post DUT SELECT (faire un SELECT)
 - Ajouter un select pour travail - FAIT
-----------------------------------
-DD/MM/AAAA est le format de date française
-----------------------------------
+- DD/MM/AAAA est le format de date française
 - Entreprise modifier bug par exemple chez Frederic Alami (probablement dû à la date dans le param)
 - Profil -> Rajouter les _POST lorsque l'on envoie le FORM
 - Etablissement -> préciser les champs erreur et mettre par défaut France comme pays
