@@ -30,6 +30,24 @@ Bienvenue dans le wiki !
 
 ##Compte rendu des rendez-vous professionnels
 
+####31/03/2015 - 10h30
+
+
+####26/03/2015 - Une certaine autre heure
+
+- Problème messagerie
+- Spé ne marche pas
+- Etablissement post DUT SELECT (faire un SELECT)
+- Ajouter un select pour travail - FAIT
+----------------------------------
+DD/MM/AAAA est le format de date française
+----------------------------------
+- Entreprise modifier bug par exemple chez Frederic Alami (probablement dû à la date dans le param)
+- Profil -> Rajouter les _POST lorsque l'on envoie le FORM
+- Etablissement -> préciser les champs erreur et mettre par défaut France comme pays
+- Header page précédente
+- Sur Firefox : Tout brûle (en particulier les dates car les input ne sont pas en date)
+
 ####19/03/2015 - Une certaine heure
 
 - Importation CSV - URGENT ET IMPORTANT - PRIORITEE
